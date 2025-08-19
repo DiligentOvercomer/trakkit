@@ -1,0 +1,99 @@
+/* 
+    Sets the margin of the <body> element to zero, 
+    removing default (user-agent styles) spacing around the page content.
+*/
+body {
+    margin: 0;
+    color: #212529;
+}
+
+/* Container for Header, Main, and Footer styled with CSS Grid */
+.container {
+    /* Ensures the container takes full height of the viewport (fallback)*/
+    min-height: 100vh;
+    /* Using dynamic viewport height for better mobile support */
+    min-height: 100dvh;
+
+    display: grid;
+    
+    /*
+        Defines a grid layout with three rows:
+        - auto → header adjusts to its content.
+        - 1fr → main fills the remaining space.
+        - auto → footer adjusts to its content.
+        This is a super common Grid pattern for page layouts.
+    */
+    grid-template-rows: auto 1fr auto;
+
+}
+
+/* Header styles */
+header {
+  display: flex;
+  justify-content: space-between; /* pushes brand left, nav right */
+  align-items: center; /* vertically centers items */
+  padding: 1rem;
+  background-color: #ffffff;
+}
+
+.brand {
+  display: flex;
+  align-items: center; /* aligns logo + name vertically */
+}
+
+.brand img {
+  width: 80px;
+  height: 80px;
+  margin-right: 0.5rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-left: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+
+/* Main content styles */
+main {
+    display: flex;
+    /* stacks children vertically */
+    flex-direction: column;
+    /* aligns children left */
+    justify-content: flex-start; 
+    /* prevent vertical stretching */
+    align-items: flex-start;     
+    background-color: #f8f9fa;
+}
+
+main button {
+    margin: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 0.25rem;
+    cursor: pointer;
+}
+
+main ul {
+  list-style: none;
+}
+
+/* Footer styles */
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #e9ecef;
+}

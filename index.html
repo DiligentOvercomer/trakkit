@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Sets character encoding to UTF-8 for wide character support -->
+    <meta charset="UTF-8">
+    <!-- Ensures proper rendering and touch zooming on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- This links to my stylesheet for styling the application -->
+    <link rel="stylesheet" href="style.css">
+    <title>Trakkit</title>
+</head>
+
+<body>
+
+    <!-- Main container for the application content -->
+    <div class="container">
+        <!-- Header section with the application title -->
+        <header>
+            <!-- App logo and name -->
+            <div class="brand">
+                <img src="./images/logo.png" alt="Trakkit logo">
+                <h1>Trakkit</h1>
+            </div>
+            <!-- Navigation menu with links to different sections of the app -->
+            <nav>
+                <ul>
+                    <li><a href="#">Habits</a></li>
+                    <li><a href="#">Goals</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </nav>
+        </header>
+
+
+        <!-- Main content area where the application will be displayed -->
+        <main>
+            <!-- Button to add a new habit -->
+            <button id="addHabitButton">Add Habit</button>
+
+            <!-- List of habits will be dynamically populated here -->
+            <ul id="habitList">
+                <!-- Example habit item -->
+                <li>
+                    <input type="checkbox" id="habit1" name="habit" value="exercise">
+                    <label for="habit1">Exercise</label>
+                </li>
+            </ul>
+        </main>
+
+        <!-- Footer section with copyright information -->
+        <footer>
+            <p>&copy; 2025 Trakkit. Made with faith, hope and love❤️</p>
+        </footer>
+    </div>
+    <!--  
+        This links JavaScript file HTML by adding a script tag just before the closing body tag. 
+        This ensures the JS loads after the DOM is built, avoiding render blocking. 
+    -->
+    <script src="app.js"></script>
+</body>
+
+</html>
